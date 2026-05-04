@@ -15,6 +15,14 @@ celery_app = Celery(
     ],
 )
 
+_beat_schedule = {}
+if settings.shafafiya_login:
+    _beat_schedule["poll-shafafiya-auth-every-120s"] = {
+        "task": "backend.app.shafafiya.polling.poll_authorization_requests",
+        "schedule": timedelta(seconds=settings.shafafiya_poll_interval_auth),
+        "args": ["authorization"],
+    }
+
 celery_app.conf.update(
     task_serializer="json",
     accept_content=["json"],
@@ -30,11 +38,5 @@ celery_app.conf.update(
         "backend.app.tasks.processing.upload_shafafiya_response": {"queue": "default"},
         "backend.app.shafafiya.polling.poll_authorization_requests": {"queue": "default"},
     },
-    beat_schedule={
-        "poll-shafafiya-auth-every-120s": {
-            "task": "backend.app.shafafiya.polling.poll_authorization_requests",
-            "schedule": timedelta(seconds=settings.shafafiya_poll_interval_auth),
-            "args": ["authorization"],
-        },
-    },
+    beat_schedule=_beat_schedule,
 )
