@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-playfair: 'Playfair Display', Georgia, serif;
+  --font-inter: 'Inter', system-ui, sans-serif;
+
+  /* shadcn CSS variables (used by button.tsx and other shadcn components) */
+  --background: 0 0% 100%;
+  --foreground: 0 0% 10%;
+  --primary: 167 47% 33%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 96%;
+  --secondary-foreground: 0 0% 10%;
+  --muted: 0 0% 96%;
+  --muted-foreground: 0 0% 45%;
+  --accent: 0 0% 96%;
+  --accent-foreground: 0 0% 10%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 0 0% 90%;
+  --input: 0 0% 90%;
+  --ring: 167 47% 33%;
+  --radius: 0.625rem;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #F5F3EF;
+  font-family: var(--font-inter);
+  color: #1A1A1A;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1CFC9;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+/* Transition defaults */
+* {
+  transition-property: color, background-color, border-color, opacity;
+  transition-duration: 150ms;
+  transition-timing-function: ease;
+}
+
+@layer base {}
+
+/* ─── Pipeline section ───────────────────────────────────────────────────── */
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.grain::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 3px 3px;
+  opacity: 0.5;
+  pointer-events: none;
+  mix-blend-mode: overlay;
+}
+
+@keyframes pulse-mint {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(123, 196, 184, 0.5); }
+  50%       { box-shadow: 0 0 0 6px rgba(123, 196, 184, 0); }
+}
+.pulse-mint {
+  animation: pulse-mint 1.4s ease-out infinite;
+}
+
+@keyframes row-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.row-in {
+  animation: row-in 360ms ease-out both;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, rgba(123, 196, 184, 0.15), #7bc4b8 60%, rgba(123, 196, 184, 0.4));
+}
+
+@keyframes drawer-slide-in {
+  from { transform: translateX(16px); opacity: 0; }
+  to   { transform: translateX(0);     opacity: 1; }
+}
+.drawer-slide-in {
+  animation: drawer-slide-in 220ms ease-out both;
+}

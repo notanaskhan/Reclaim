@@ -1,0 +1,118 @@
+ACME CORPORATION EMPLOYEE HEALTH BENEFIT PLAN
+SUMMARY PLAN DESCRIPTION (SPD) — PLAN YEAR 2024
+
+EFFECTIVE DATE: January 1, 2024
+
+SECTION 1 — ELIGIBILITY AND ENROLLMENT
+All full-time employees working 30 or more hours per week are eligible to enroll in the
+ACME Health Benefit Plan. Coverage becomes effective on the first day of the month
+following 30 days of employment. Dependents (spouse and children under age 26) may also
+be enrolled during open enrollment or a qualifying life event.
+
+SECTION 2 — COVERED BENEFITS
+
+2.1 Preventive Care
+The plan covers 100% of in-network preventive care services with no cost-sharing, including:
+- Annual wellness exams (CPT 99385-99397)
+- Routine screenings: colonoscopy (CPT 45378) at age 50 or older (every 10 years)
+- Mammograms (CPT 77067) annually for women age 40 and over
+- Immunizations and vaccines (CPT 90460-90474, 90700-90749)
+
+2.2 Office Visits
+Participating provider office visits (CPT 99201-99215) are covered subject to:
+- In-Network: $30 copay per visit
+- Out-of-Network: 50% coinsurance after deductible
+
+2.3 Specialist Care
+Specialist office visits require a referral from your primary care provider.
+- In-Network: $50 copay per visit
+- Prior authorization is required for visits exceeding 20 specialist sessions per year.
+
+2.4 Hospitalization and Inpatient Services
+Inpatient admissions (CPT 99221-99223, 99231-99233, 99238-99239) are covered at:
+- In-Network: 20% coinsurance after deductible
+- Out-of-Network: 50% coinsurance after deductible
+- Prior Authorization REQUIRED for all non-emergency inpatient admissions.
+
+2.5 Outpatient Surgery
+Covered at:
+- In-Network: 20% coinsurance after deductible
+- Out-of-Network: 50% coinsurance after deductible
+- Prior Authorization REQUIRED for procedures with billed charges exceeding $5,000.
+
+2.6 Emergency Services
+Emergency room visits are covered at in-network rates regardless of provider network status.
+- Copay: $250 per visit (waived if admitted).
+
+2.7 Mental Health and Substance Use Disorder
+Mental health services are covered at parity with medical/surgical benefits.
+- Outpatient psychotherapy (CPT 90832, 90834, 90837): $30 copay per session
+- Inpatient psychiatric care: same as inpatient medical (prior authorization required)
+
+2.8 Physical Therapy and Rehabilitation
+Physical therapy (CPT 97110, 97530) and occupational therapy are covered:
+- Up to 60 visits per calendar year combined
+- In-Network: $40 copay per visit
+- Prior authorization required after 20 visits
+
+2.9 Diagnostic Services
+- Laboratory services (CPT 80000-89999): Covered at 100% in-network after copay
+- Radiology/Imaging (CPT 70000-79999): 20% coinsurance after deductible
+- Advanced imaging (MRI, CT, PET) requires Prior Authorization.
+
+2.10 Durable Medical Equipment (DME)
+Covered at 80% of allowed amount after deductible.
+Prior authorization required for DME exceeding $500.
+
+SECTION 3 — EXCLUSIONS AND LIMITATIONS
+
+The following services are NOT covered benefits under this plan:
+3.1 Cosmetic surgery or procedures performed solely for aesthetic purposes
+3.2 Experimental or investigational treatments not approved by the FDA
+3.3 Services for conditions resulting from war, riot, or civil disturbance
+3.4 Dental services (except accidental injury)
+3.5 Vision care, eyeglasses, or contact lenses (except post-cataract surgery)
+3.6 Weight loss programs, bariatric surgery, or related services (unless medically necessary
+    and approved by the plan's Medical Director with prior authorization)
+3.7 Fertility treatments, in-vitro fertilization, or surrogacy
+3.8 Services not deemed medically necessary by the plan's Medical Director
+3.9 Services provided by a non-licensed provider
+3.10 Personal comfort items in hospital (telephone, television, etc.)
+
+SECTION 4 — PRIOR AUTHORIZATION REQUIREMENTS
+The following services require prior authorization before services are rendered:
+- All inpatient admissions (non-emergency)
+- Outpatient surgery with charges > $5,000
+- Advanced imaging (MRI, CT, PET) — CPT 70553, 74177, 78816
+- Home health services
+- Skilled nursing facility admissions
+- Specialty pharmacy drugs (Tier 3 and above)
+- Bariatric surgery (with Medical Director approval only)
+- Physical/occupational therapy beyond 20 visits
+
+Failure to obtain prior authorization may result in claim denial or reduced benefits.
+
+SECTION 5 — COORDINATION OF BENEFITS (COB)
+When a member is covered under more than one health plan, this plan will coordinate
+benefits to avoid duplication of payments. The Birthday Rule applies for dependents:
+the parent whose birthday falls earliest in the calendar year is primary. The year of
+birth is not considered — only the month and day.
+
+SECTION 6 — STOP-LOSS PROVISIONS
+This plan is self-funded by ACME Corporation and is protected by stop-loss insurance.
+- Individual Stop-Loss (ISL): $50,000 per member per plan year
+  When a member's paid claims reach the ISL attachment point, excess claims are
+  reimbursed by the stop-loss carrier (Catastrophic Claim Reporting required).
+- Aggregate Stop-Loss (ASL): $500,000 per plan year
+  When total paid claims for all covered members exceed the ASL threshold,
+  excess claims are reimbursed by the stop-loss carrier.
+
+SECTION 7 — CLAIMS FILING
+Claims must be filed within 12 months of the date of service.
+Electronic claims (X12 837) are preferred. Paper claims (CMS-1500) are accepted.
+To file a claim, contact the claims department at claims@acme-health.com.
+
+SECTION 8 — APPEALS AND GRIEVANCES
+Members may appeal denied claims within 180 days of the denial notice.
+External review is available for final internal appeals denials.
+Contact the Plan Administrator at 1-800-ACME-HBP for assistance.

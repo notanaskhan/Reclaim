@@ -1,0 +1,944 @@
+[
+  {
+    "index": 1,
+    "file": "claim_001_clean_office_visit.edi",
+    "claim_number": "CLM00001",
+    "scenario": "clean_office_visit",
+    "messy": false,
+    "member_id": "MBR-041",
+    "npi": "1578204568",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-01-13",
+    "cpt_codes": [
+      "99212"
+    ],
+    "icd_codes": [
+      "S72.001A"
+    ]
+  },
+  {
+    "index": 2,
+    "file": "claim_002_clean_lab_work.edi",
+    "claim_number": "CLM00002",
+    "scenario": "clean_lab_work",
+    "messy": false,
+    "member_id": "MBR-028",
+    "npi": "1245319599",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-01-16",
+    "cpt_codes": [
+      "80061"
+    ],
+    "icd_codes": [
+      "N18.3",
+      "M54.5"
+    ]
+  },
+  {
+    "index": 3,
+    "file": "claim_003_clean_imaging.edi",
+    "claim_number": "CLM00003",
+    "scenario": "clean_imaging",
+    "messy": false,
+    "member_id": "MBR-015",
+    "npi": "1578204568",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-10-28",
+    "cpt_codes": [
+      "70553"
+    ],
+    "icd_codes": [
+      "F32.9",
+      "Z00.00"
+    ]
+  },
+  {
+    "index": 4,
+    "file": "claim_004_clean_procedure.edi",
+    "claim_number": "CLM00004",
+    "scenario": "clean_procedure",
+    "messy": false,
+    "member_id": "MBR-007",
+    "npi": "1245319599",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-07-13",
+    "cpt_codes": [
+      "27447",
+      "93000"
+    ],
+    "icd_codes": [
+      "Z23",
+      "K92.1"
+    ]
+  },
+  {
+    "index": 5,
+    "file": "claim_005_clean_surgery_high_dollar.edi",
+    "claim_number": "CLM00005",
+    "scenario": "clean_surgery_high_dollar",
+    "messy": false,
+    "member_id": "MBR-040",
+    "npi": "1467560003",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-10-22",
+    "cpt_codes": [
+      "27130"
+    ],
+    "icd_codes": [
+      "R07.9",
+      "Z00.00"
+    ]
+  },
+  {
+    "index": 6,
+    "file": "claim_006_messy_invalid_npi.edi",
+    "claim_number": "CLM00006",
+    "scenario": "messy_invalid_npi",
+    "messy": true,
+    "member_id": "MBR-007",
+    "npi": "9999999990",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-08-20",
+    "cpt_codes": [
+      "99212",
+      "99213"
+    ],
+    "icd_codes": [
+      "M54.5",
+      "S72.001A"
+    ]
+  },
+  {
+    "index": 7,
+    "file": "claim_007_messy_missing_taxonomy.edi",
+    "claim_number": "CLM00007",
+    "scenario": "messy_missing_taxonomy",
+    "messy": true,
+    "member_id": "MBR-003",
+    "npi": "1578204568",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-07-13",
+    "cpt_codes": [
+      "99215",
+      "99212",
+      "99213"
+    ],
+    "icd_codes": [
+      "G43.909",
+      "R07.9"
+    ]
+  },
+  {
+    "index": 8,
+    "file": "claim_008_messy_mue_violation.edi",
+    "claim_number": "CLM00008",
+    "scenario": "messy_mue_violation",
+    "messy": true,
+    "member_id": "MBR-004",
+    "npi": "1801234567",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-07-21",
+    "cpt_codes": [
+      "99212",
+      "99215"
+    ],
+    "icd_codes": [
+      "Z23",
+      "C34.10"
+    ]
+  },
+  {
+    "index": 9,
+    "file": "claim_009_clean_inpatient.edi",
+    "claim_number": "CLM00009",
+    "scenario": "clean_inpatient",
+    "messy": false,
+    "member_id": "MBR-008",
+    "npi": "1326054557",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-11-17",
+    "cpt_codes": [
+      "99232",
+      "99221",
+      "99222"
+    ],
+    "icd_codes": [
+      "C34.10",
+      "K92.1",
+      "N18.3",
+      "Z00.00"
+    ]
+  },
+  {
+    "index": 10,
+    "file": "claim_010_clean_therapy.edi",
+    "claim_number": "CLM00010",
+    "scenario": "clean_therapy",
+    "messy": false,
+    "member_id": "MBR-008",
+    "npi": "1326054557",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-08-10",
+    "cpt_codes": [
+      "97110"
+    ],
+    "icd_codes": [
+      "N18.3"
+    ]
+  },
+  {
+    "index": 11,
+    "file": "claim_011_clean_office_visit.edi",
+    "claim_number": "CLM00011",
+    "scenario": "clean_office_visit",
+    "messy": false,
+    "member_id": "MBR-041",
+    "npi": "1689348979",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-03-19",
+    "cpt_codes": [
+      "99215"
+    ],
+    "icd_codes": [
+      "C34.10"
+    ]
+  },
+  {
+    "index": 12,
+    "file": "claim_012_clean_lab_work.edi",
+    "claim_number": "CLM00012",
+    "scenario": "clean_lab_work",
+    "messy": false,
+    "member_id": "MBR-020",
+    "npi": "1467560003",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-01-30",
+    "cpt_codes": [
+      "80053"
+    ],
+    "icd_codes": [
+      "G43.909",
+      "I10",
+      "R07.9"
+    ]
+  },
+  {
+    "index": 13,
+    "file": "claim_013_clean_imaging.edi",
+    "claim_number": "CLM00013",
+    "scenario": "clean_imaging",
+    "messy": false,
+    "member_id": "MBR-031",
+    "npi": "1912345678",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-05-15",
+    "cpt_codes": [
+      "74177",
+      "70553",
+      "73721"
+    ],
+    "icd_codes": [
+      "Z23"
+    ]
+  },
+  {
+    "index": 14,
+    "file": "claim_014_clean_procedure.edi",
+    "claim_number": "CLM00014",
+    "scenario": "clean_procedure",
+    "messy": false,
+    "member_id": "MBR-002",
+    "npi": "1467560003",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-10-28",
+    "cpt_codes": [
+      "45378"
+    ],
+    "icd_codes": [
+      "I10",
+      "J18.9"
+    ]
+  },
+  {
+    "index": 15,
+    "file": "claim_015_clean_surgery_high_dollar.edi",
+    "claim_number": "CLM00015",
+    "scenario": "clean_surgery_high_dollar",
+    "messy": false,
+    "member_id": "MBR-018",
+    "npi": "1912345678",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-04-19",
+    "cpt_codes": [
+      "64479",
+      "64483",
+      "27130"
+    ],
+    "icd_codes": [
+      "R07.9",
+      "J06.9",
+      "M54.5"
+    ]
+  },
+  {
+    "index": 16,
+    "file": "claim_016_messy_invalid_npi.edi",
+    "claim_number": "CLM00016",
+    "scenario": "messy_invalid_npi",
+    "messy": true,
+    "member_id": "MBR-001",
+    "npi": "0000000000",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-06-22",
+    "cpt_codes": [
+      "99212"
+    ],
+    "icd_codes": [
+      "E11.9",
+      "J06.9"
+    ]
+  },
+  {
+    "index": 17,
+    "file": "claim_017_messy_missing_taxonomy.edi",
+    "claim_number": "CLM00017",
+    "scenario": "messy_missing_taxonomy",
+    "messy": true,
+    "member_id": "MBR-009",
+    "npi": "1912345678",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-01-26",
+    "cpt_codes": [
+      "99211"
+    ],
+    "icd_codes": [
+      "E11.9"
+    ]
+  },
+  {
+    "index": 18,
+    "file": "claim_018_messy_mue_violation.edi",
+    "claim_number": "CLM00018",
+    "scenario": "messy_mue_violation",
+    "messy": true,
+    "member_id": "MBR-003",
+    "npi": "1790001234",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-01-02",
+    "cpt_codes": [
+      "99213",
+      "99214"
+    ],
+    "icd_codes": [
+      "E11.9",
+      "M54.5"
+    ]
+  },
+  {
+    "index": 19,
+    "file": "claim_019_clean_inpatient.edi",
+    "claim_number": "CLM00019",
+    "scenario": "clean_inpatient",
+    "messy": false,
+    "member_id": "MBR-038",
+    "npi": "1912345678",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-09-14",
+    "cpt_codes": [
+      "99238"
+    ],
+    "icd_codes": [
+      "G43.909",
+      "E11.9",
+      "I10"
+    ]
+  },
+  {
+    "index": 20,
+    "file": "claim_020_clean_therapy.edi",
+    "claim_number": "CLM00020",
+    "scenario": "clean_therapy",
+    "messy": false,
+    "member_id": "MBR-026",
+    "npi": "1467560003",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-10-18",
+    "cpt_codes": [
+      "90837",
+      "97110",
+      "97530"
+    ],
+    "icd_codes": [
+      "S72.001A",
+      "C34.10"
+    ]
+  },
+  {
+    "index": 21,
+    "file": "claim_021_clean_office_visit.edi",
+    "claim_number": "CLM00021",
+    "scenario": "clean_office_visit",
+    "messy": false,
+    "member_id": "MBR-020",
+    "npi": "1245319599",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-06-10",
+    "cpt_codes": [
+      "99215",
+      "99211"
+    ],
+    "icd_codes": [
+      "N18.3"
+    ]
+  },
+  {
+    "index": 22,
+    "file": "claim_022_clean_lab_work.edi",
+    "claim_number": "CLM00022",
+    "scenario": "clean_lab_work",
+    "messy": false,
+    "member_id": "MBR-019",
+    "npi": "1912345678",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-08-12",
+    "cpt_codes": [
+      "80061",
+      "80053"
+    ],
+    "icd_codes": [
+      "L40.0",
+      "S72.001A",
+      "I10"
+    ]
+  },
+  {
+    "index": 23,
+    "file": "claim_023_clean_imaging.edi",
+    "claim_number": "CLM00023",
+    "scenario": "clean_imaging",
+    "messy": false,
+    "member_id": "MBR-018",
+    "npi": "1467560003",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-11-05",
+    "cpt_codes": [
+      "70553",
+      "73721"
+    ],
+    "icd_codes": [
+      "Z00.00",
+      "G43.909"
+    ]
+  },
+  {
+    "index": 24,
+    "file": "claim_024_clean_procedure.edi",
+    "claim_number": "CLM00024",
+    "scenario": "clean_procedure",
+    "messy": false,
+    "member_id": "MBR-041",
+    "npi": "1801234567",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-03-23",
+    "cpt_codes": [
+      "36415",
+      "45378",
+      "27447"
+    ],
+    "icd_codes": [
+      "L40.0",
+      "Z23"
+    ]
+  },
+  {
+    "index": 25,
+    "file": "claim_025_clean_surgery_high_dollar.edi",
+    "claim_number": "CLM00025",
+    "scenario": "clean_surgery_high_dollar",
+    "messy": false,
+    "member_id": "MBR-023",
+    "npi": "1467560003",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-12-15",
+    "cpt_codes": [
+      "29881"
+    ],
+    "icd_codes": [
+      "C34.10",
+      "Z23",
+      "E11.9"
+    ]
+  },
+  {
+    "index": 26,
+    "file": "claim_026_messy_invalid_npi.edi",
+    "claim_number": "CLM00026",
+    "scenario": "messy_invalid_npi",
+    "messy": true,
+    "member_id": "MBR-003",
+    "npi": "0000000000",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-01-13",
+    "cpt_codes": [
+      "99214",
+      "99212"
+    ],
+    "icd_codes": [
+      "E11.9",
+      "R07.9"
+    ]
+  },
+  {
+    "index": 27,
+    "file": "claim_027_messy_missing_taxonomy.edi",
+    "claim_number": "CLM00027",
+    "scenario": "messy_missing_taxonomy",
+    "messy": true,
+    "member_id": "MBR-006",
+    "npi": "1467560003",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-04-26",
+    "cpt_codes": [
+      "99212"
+    ],
+    "icd_codes": [
+      "F32.9",
+      "Z00.00"
+    ]
+  },
+  {
+    "index": 28,
+    "file": "claim_028_messy_mue_violation.edi",
+    "claim_number": "CLM00028",
+    "scenario": "messy_mue_violation",
+    "messy": true,
+    "member_id": "MBR-009",
+    "npi": "1912345678",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-12-13",
+    "cpt_codes": [
+      "99211"
+    ],
+    "icd_codes": [
+      "E11.9",
+      "C34.10"
+    ]
+  },
+  {
+    "index": 29,
+    "file": "claim_029_clean_inpatient.edi",
+    "claim_number": "CLM00029",
+    "scenario": "clean_inpatient",
+    "messy": false,
+    "member_id": "MBR-023",
+    "npi": "1023456789",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-08-11",
+    "cpt_codes": [
+      "99232"
+    ],
+    "icd_codes": [
+      "Z00.00",
+      "J18.9",
+      "Z23"
+    ]
+  },
+  {
+    "index": 30,
+    "file": "claim_030_clean_therapy.edi",
+    "claim_number": "CLM00030",
+    "scenario": "clean_therapy",
+    "messy": false,
+    "member_id": "MBR-044",
+    "npi": "1790001234",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-07-05",
+    "cpt_codes": [
+      "97110",
+      "97530",
+      "90834"
+    ],
+    "icd_codes": [
+      "Z23"
+    ]
+  },
+  {
+    "index": 31,
+    "file": "claim_031_clean_office_visit.edi",
+    "claim_number": "CLM00031",
+    "scenario": "clean_office_visit",
+    "messy": false,
+    "member_id": "MBR-025",
+    "npi": "1023456789",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-11-11",
+    "cpt_codes": [
+      "99215",
+      "99211"
+    ],
+    "icd_codes": [
+      "Z00.00",
+      "M54.5"
+    ]
+  },
+  {
+    "index": 32,
+    "file": "claim_032_clean_lab_work.edi",
+    "claim_number": "CLM00032",
+    "scenario": "clean_lab_work",
+    "messy": false,
+    "member_id": "MBR-014",
+    "npi": "1245319599",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-03-27",
+    "cpt_codes": [
+      "80061",
+      "84443",
+      "80053"
+    ],
+    "icd_codes": [
+      "S72.001A",
+      "Z00.00"
+    ]
+  },
+  {
+    "index": 33,
+    "file": "claim_033_clean_imaging.edi",
+    "claim_number": "CLM00033",
+    "scenario": "clean_imaging",
+    "messy": false,
+    "member_id": "MBR-037",
+    "npi": "1790001234",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-12-22",
+    "cpt_codes": [
+      "70553",
+      "72148"
+    ],
+    "icd_codes": [
+      "L40.0"
+    ]
+  },
+  {
+    "index": 34,
+    "file": "claim_034_clean_procedure.edi",
+    "claim_number": "CLM00034",
+    "scenario": "clean_procedure",
+    "messy": false,
+    "member_id": "MBR-034",
+    "npi": "1912345678",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-01-26",
+    "cpt_codes": [
+      "36415"
+    ],
+    "icd_codes": [
+      "R07.9",
+      "K92.1"
+    ]
+  },
+  {
+    "index": 35,
+    "file": "claim_035_clean_surgery_high_dollar.edi",
+    "claim_number": "CLM00035",
+    "scenario": "clean_surgery_high_dollar",
+    "messy": false,
+    "member_id": "MBR-021",
+    "npi": "1912345678",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-11-09",
+    "cpt_codes": [
+      "64483",
+      "29827",
+      "29881"
+    ],
+    "icd_codes": [
+      "K92.1",
+      "Z00.00",
+      "R07.9"
+    ]
+  },
+  {
+    "index": 36,
+    "file": "claim_036_messy_invalid_npi.edi",
+    "claim_number": "CLM00036",
+    "scenario": "messy_invalid_npi",
+    "messy": true,
+    "member_id": "MBR-004",
+    "npi": "1111111111",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-06-20",
+    "cpt_codes": [
+      "99212"
+    ],
+    "icd_codes": [
+      "M54.5"
+    ]
+  },
+  {
+    "index": 37,
+    "file": "claim_037_messy_missing_taxonomy.edi",
+    "claim_number": "CLM00037",
+    "scenario": "messy_missing_taxonomy",
+    "messy": true,
+    "member_id": "MBR-007",
+    "npi": "1801234567",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-10-04",
+    "cpt_codes": [
+      "99211",
+      "99212"
+    ],
+    "icd_codes": [
+      "J06.9",
+      "R07.9"
+    ]
+  },
+  {
+    "index": 38,
+    "file": "claim_038_messy_mue_violation.edi",
+    "claim_number": "CLM00038",
+    "scenario": "messy_mue_violation",
+    "messy": true,
+    "member_id": "MBR-005",
+    "npi": "1912345678",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-08-02",
+    "cpt_codes": [
+      "99215",
+      "99212",
+      "99214"
+    ],
+    "icd_codes": [
+      "Z00.00"
+    ]
+  },
+  {
+    "index": 39,
+    "file": "claim_039_clean_inpatient.edi",
+    "claim_number": "CLM00039",
+    "scenario": "clean_inpatient",
+    "messy": false,
+    "member_id": "MBR-002",
+    "npi": "1023456789",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-10-30",
+    "cpt_codes": [
+      "99221"
+    ],
+    "icd_codes": [
+      "E11.9",
+      "G43.909",
+      "K92.1",
+      "L40.0"
+    ]
+  },
+  {
+    "index": 40,
+    "file": "claim_040_clean_therapy.edi",
+    "claim_number": "CLM00040",
+    "scenario": "clean_therapy",
+    "messy": false,
+    "member_id": "MBR-030",
+    "npi": "1790001234",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-06-21",
+    "cpt_codes": [
+      "97110",
+      "90837"
+    ],
+    "icd_codes": [
+      "J18.9",
+      "Z23"
+    ]
+  },
+  {
+    "index": 41,
+    "file": "claim_041_clean_office_visit.edi",
+    "claim_number": "CLM00041",
+    "scenario": "clean_office_visit",
+    "messy": false,
+    "member_id": "MBR-003",
+    "npi": "1467560003",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-05-06",
+    "cpt_codes": [
+      "99215"
+    ],
+    "icd_codes": [
+      "M54.5"
+    ]
+  },
+  {
+    "index": 42,
+    "file": "claim_042_clean_lab_work.edi",
+    "claim_number": "CLM00042",
+    "scenario": "clean_lab_work",
+    "messy": false,
+    "member_id": "MBR-014",
+    "npi": "1578204568",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-12-24",
+    "cpt_codes": [
+      "85025",
+      "80053"
+    ],
+    "icd_codes": [
+      "Z00.00",
+      "I10"
+    ]
+  },
+  {
+    "index": 43,
+    "file": "claim_043_clean_imaging.edi",
+    "claim_number": "CLM00043",
+    "scenario": "clean_imaging",
+    "messy": false,
+    "member_id": "MBR-013",
+    "npi": "1467560003",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-10-30",
+    "cpt_codes": [
+      "73721",
+      "71046",
+      "72148"
+    ],
+    "icd_codes": [
+      "F32.9"
+    ]
+  },
+  {
+    "index": 44,
+    "file": "claim_044_clean_procedure.edi",
+    "claim_number": "CLM00044",
+    "scenario": "clean_procedure",
+    "messy": false,
+    "member_id": "MBR-041",
+    "npi": "1326054557",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-12-28",
+    "cpt_codes": [
+      "27447"
+    ],
+    "icd_codes": [
+      "C34.10",
+      "R07.9",
+      "N18.3"
+    ]
+  },
+  {
+    "index": 45,
+    "file": "claim_045_clean_surgery_high_dollar.edi",
+    "claim_number": "CLM00045",
+    "scenario": "clean_surgery_high_dollar",
+    "messy": false,
+    "member_id": "MBR-038",
+    "npi": "1467560003",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-06-14",
+    "cpt_codes": [
+      "29881"
+    ],
+    "icd_codes": [
+      "M54.5",
+      "R07.9",
+      "K92.1"
+    ]
+  },
+  {
+    "index": 46,
+    "file": "claim_046_messy_invalid_npi.edi",
+    "claim_number": "CLM00046",
+    "scenario": "messy_invalid_npi",
+    "messy": true,
+    "member_id": "MBR-001",
+    "npi": "0000000000",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-06-15",
+    "cpt_codes": [
+      "99213"
+    ],
+    "icd_codes": [
+      "F32.9",
+      "Z00.00"
+    ]
+  },
+  {
+    "index": 47,
+    "file": "claim_047_messy_missing_taxonomy.edi",
+    "claim_number": "CLM00047",
+    "scenario": "messy_missing_taxonomy",
+    "messy": true,
+    "member_id": "MBR-009",
+    "npi": "1467560003",
+    "plan_id": "PLAN-ACME-2024",
+    "service_date": "2024-02-13",
+    "cpt_codes": [
+      "99214",
+      "99215",
+      "99213"
+    ],
+    "icd_codes": [
+      "Z23"
+    ]
+  },
+  {
+    "index": 48,
+    "file": "claim_048_messy_mue_violation.edi",
+    "claim_number": "CLM00048",
+    "scenario": "messy_mue_violation",
+    "messy": true,
+    "member_id": "MBR-008",
+    "npi": "1912345678",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-08-05",
+    "cpt_codes": [
+      "99214",
+      "99213"
+    ],
+    "icd_codes": [
+      "Z00.00",
+      "M54.5"
+    ]
+  },
+  {
+    "index": 49,
+    "file": "claim_049_clean_inpatient.edi",
+    "claim_number": "CLM00049",
+    "scenario": "clean_inpatient",
+    "messy": false,
+    "member_id": "MBR-014",
+    "npi": "1023456789",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-05-21",
+    "cpt_codes": [
+      "99238",
+      "99231",
+      "99221"
+    ],
+    "icd_codes": [
+      "Z00.00",
+      "M54.5",
+      "F32.9"
+    ]
+  },
+  {
+    "index": 50,
+    "file": "claim_050_clean_therapy.edi",
+    "claim_number": "CLM00050",
+    "scenario": "clean_therapy",
+    "messy": false,
+    "member_id": "MBR-049",
+    "npi": "1234567893",
+    "plan_id": "PLAN-BETA-2024",
+    "service_date": "2024-02-22",
+    "cpt_codes": [
+      "97530",
+      "90834"
+    ],
+    "icd_codes": [
+      "F32.9",
+      "E11.9"
+    ]
+  }
+]

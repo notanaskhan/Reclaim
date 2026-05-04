@@ -1,0 +1,106 @@
+
+
+services:
+  # ── PostgreSQL 16 + pgvector ──────────────────────────────────────────────
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: reclaim_postgres
+    environment:
+      POSTGRES_DB: reclaim_db
+      POSTGRES_USER: reclaim
+      POSTGRES_PASSWORD: reclaim_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U reclaim -d reclaim_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # ── Redis ─────────────────────────────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: reclaim_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  # ── FastAPI backend ───────────────────────────────────────────────────────
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: reclaim_backend
+    environment:
+      DATABASE_URL: postgresql+asyncpg://reclaim:reclaim_pass@postgres:5432/reclaim_db
+      DATABASE_URL_SYNC: postgresql+psycopg2://reclaim:reclaim_pass@postgres:5432/reclaim_db
+      REDIS_URL: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/0
+      CELERY_RESULT_BACKEND: redis://redis:6379/1
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app/backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  # ── Celery worker (AI processing jobs) ───────────────────────────────────
+  celery-worker:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: reclaim_celery_worker
+    environment:
+      DATABASE_URL: postgresql+asyncpg://reclaim:reclaim_pass@postgres:5432/reclaim_db
+      DATABASE_URL_SYNC: postgresql+psycopg2://reclaim:reclaim_pass@postgres:5432/reclaim_db
+      REDIS_URL: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/0
+      CELERY_RESULT_BACKEND: redis://redis:6379/1
+    env_file:
+      - .env
+    volumes:
+      - ./backend:/app/backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: celery -A backend.app.tasks.celery_app worker --loglevel=info --concurrency=4 -Q default,ai_processing,document_extraction
+
+  # ── Celery Beat (Shafafiya polling scheduler) ─────────────────────────────
+  celery-beat:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: reclaim_celery_beat
+    environment:
+      DATABASE_URL: postgresql+asyncpg://reclaim:reclaim_pass@postgres:5432/reclaim_db
+      DATABASE_URL_SYNC: postgresql+psycopg2://reclaim:reclaim_pass@postgres:5432/reclaim_db
+      REDIS_URL: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/0
+      CELERY_RESULT_BACKEND: redis://redis:6379/1
+    env_file:
+      - .env
+    volumes:
+      - ./backend:/app/backend
+    depends_on:
+      - celery-worker
+    command: celery -A backend.app.tasks.celery_app beat --loglevel=info --scheduler celery.beat.PersistentScheduler
+
+volumes:
+  postgres_data:
+  redis_data:

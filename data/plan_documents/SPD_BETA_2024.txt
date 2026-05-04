@@ -1,0 +1,73 @@
+BETA TECHNOLOGIES EMPLOYEE HEALTH BENEFIT PLAN
+SUMMARY PLAN DESCRIPTION (SPD) — PLAN YEAR 2024
+
+EFFECTIVE DATE: January 1, 2024
+
+SECTION 1 — ELIGIBILITY
+All employees working a minimum of 20 hours per week are eligible. Coverage begins
+on the hire date for employees hired on the 1st through 15th of the month;
+otherwise on the 1st of the following month.
+
+SECTION 2 — COVERED BENEFITS
+
+2.1 Preventive Services
+Covered at 100% in-network. Includes:
+- Annual physicals (CPT 99385-99397)
+- Cancer screenings as recommended by the USPSTF
+- Pediatric immunizations and well-child visits
+
+2.2 Primary and Specialist Care
+- Primary Care: $20 copay
+- Specialist: $60 copay (referral not required)
+- Telehealth visits: $15 copay
+
+2.3 Inpatient Hospital Care
+Prior authorization required for all planned inpatient admissions.
+- In-Network: 10% coinsurance after $2,500 individual deductible
+- Out-of-Network: 40% coinsurance after out-of-network deductible
+
+2.4 Emergency Care
+$500 copay per emergency room visit (waived if admitted within 24 hours).
+
+2.5 Behavioral Health
+Covered at parity with medical benefits.
+- Outpatient therapy: $30 copay per visit (no session limit)
+- Inpatient: same as medical inpatient benefits
+
+2.6 Chiropractic and Physical Therapy
+- Up to 30 visits per year, $40 copay per visit
+- No prior authorization required for the first 10 visits
+
+SECTION 3 — EXCLUSIONS
+
+The following services are excluded from coverage:
+3.1 Cosmetic or reconstructive procedures not related to an illness or injury
+3.2 Experimental, investigational, or unproven treatments
+3.3 Services not medically necessary
+3.4 Dental and vision (covered under separate plans)
+3.5 Infertility treatment beyond initial diagnostic workup
+3.6 Non-FDA-approved medications
+3.7 Weight loss surgery unless body mass index exceeds 40 (or 35 with co-morbidities)
+    AND prior authorization is approved by the Medical Director
+3.8 Custodial or personal care services
+
+SECTION 4 — PRIOR AUTHORIZATION
+Required for:
+- All inpatient admissions (planned)
+- Advanced imaging: MRI (CPT 70553, 73721, 72148), CT (CPT 74177), PET scans
+- Specialty drugs (biologics, specialty pharmacy)
+- Home health care
+- Durable Medical Equipment > $1,000
+
+SECTION 5 — COORDINATION OF BENEFITS
+Birthday Rule applies for dependent children covered under two plans.
+The parent with the earlier birthday (month/day) in the calendar year provides primary coverage.
+
+SECTION 6 — STOP-LOSS
+This is a self-insured plan.
+- Individual Stop-Loss: $50,000 per covered person per plan year
+- Aggregate Stop-Loss: $500,000 per plan year
+
+SECTION 7 — CLAIMS SUBMISSION
+Claims must be submitted within 90 days of service date.
+Preferred method: Electronic submission (X12 837).

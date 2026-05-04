@@ -1,0 +1,213 @@
+{
+  "_meta": {
+    "description": "Mock NCCI (National Correct Coding Initiative) edit tables for MVP testing.",
+    "source": "Synthetic - representative of CMS NCCI edits",
+    "version": "2024-Q4",
+    "last_updated": "2024-10-01"
+  },
+  "ptp_edits": [
+    {
+      "column_1_code": "99213",
+      "column_2_code": "99212",
+      "modifier_indicator": "0",
+      "description": "Cannot bill 99213 and 99212 on same date for same patient",
+      "effective_date": "1996-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "99214",
+      "column_2_code": "99213",
+      "modifier_indicator": "0",
+      "description": "Cannot bill 99214 and 99213 on same date for same patient",
+      "effective_date": "1996-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "99214",
+      "column_2_code": "99212",
+      "modifier_indicator": "0",
+      "description": "Cannot bill 99214 and 99212 on same date for same patient",
+      "effective_date": "1996-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "45378",
+      "column_2_code": "45330",
+      "modifier_indicator": "1",
+      "description": "Colonoscopy and sigmoidoscopy same session - modifier allowed",
+      "effective_date": "2000-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "27447",
+      "column_2_code": "27370",
+      "modifier_indicator": "0",
+      "description": "Total knee replacement includes knee arthroscopy",
+      "effective_date": "2005-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "93000",
+      "column_2_code": "93005",
+      "modifier_indicator": "0",
+      "description": "ECG with interpretation includes tracing component",
+      "effective_date": "1996-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "36415",
+      "column_2_code": "36416",
+      "modifier_indicator": "0",
+      "description": "Routine venipuncture and capillary blood collection same session",
+      "effective_date": "2010-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "99232",
+      "column_2_code": "99231",
+      "modifier_indicator": "0",
+      "description": "Cannot bill two levels of subsequent hospital care same day",
+      "effective_date": "1996-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "43239",
+      "column_2_code": "43235",
+      "modifier_indicator": "1",
+      "description": "Upper GI endoscopy with biopsy - modifier may apply",
+      "effective_date": "2003-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "11042",
+      "column_2_code": "97597",
+      "modifier_indicator": "1",
+      "description": "Debridement services - anatomically distinct sites require modifier",
+      "effective_date": "2011-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "64483",
+      "column_2_code": "64479",
+      "modifier_indicator": "1",
+      "description": "Epidural injection lumbar and cervical same session",
+      "effective_date": "2008-01-01",
+      "deletion_date": null
+    },
+    {
+      "column_1_code": "29827",
+      "column_2_code": "29824",
+      "modifier_indicator": "0",
+      "description": "Shoulder rotator cuff repair includes distal clavicle excision",
+      "effective_date": "2012-01-01",
+      "deletion_date": null
+    }
+  ],
+  "mue_edits": [
+    {
+      "hcpcs_code": "99213",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "2",
+      "description": "Office/outpatient E&M established - 1 unit per date",
+      "rationale": "Anatomic consideration"
+    },
+    {
+      "hcpcs_code": "99214",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "2",
+      "description": "Office/outpatient E&M established - 1 unit per date",
+      "rationale": "Anatomic consideration"
+    },
+    {
+      "hcpcs_code": "99215",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "2",
+      "description": "Office/outpatient E&M established - 1 unit per date",
+      "rationale": "Anatomic consideration"
+    },
+    {
+      "hcpcs_code": "27447",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "2",
+      "description": "Total knee arthroplasty - 1 unit per date per knee",
+      "rationale": "Anatomic consideration"
+    },
+    {
+      "hcpcs_code": "27130",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "2",
+      "description": "Total hip arthroplasty - 1 per date",
+      "rationale": "Anatomic consideration"
+    },
+    {
+      "hcpcs_code": "45378",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "2",
+      "description": "Colonoscopy - 1 per date",
+      "rationale": "Anatomic consideration"
+    },
+    {
+      "hcpcs_code": "93000",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "2",
+      "description": "Electrocardiogram routine - 1 per date",
+      "rationale": "Clinical"
+    },
+    {
+      "hcpcs_code": "36415",
+      "mue_value": 3,
+      "mue_adjudication_indicator": "3",
+      "description": "Routine venipuncture - max 3 per date",
+      "rationale": "Clinical"
+    },
+    {
+      "hcpcs_code": "99232",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "2",
+      "description": "Subsequent hospital care - 1 per date",
+      "rationale": "Clinical"
+    },
+    {
+      "hcpcs_code": "80053",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "3",
+      "description": "Comprehensive metabolic panel - 1 per date",
+      "rationale": "Clinical"
+    },
+    {
+      "hcpcs_code": "85025",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "3",
+      "description": "CBC with differential - 1 per date",
+      "rationale": "Clinical"
+    },
+    {
+      "hcpcs_code": "71046",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "2",
+      "description": "Chest X-ray 2 views - 1 per date",
+      "rationale": "Anatomic consideration"
+    },
+    {
+      "hcpcs_code": "70553",
+      "mue_value": 1,
+      "mue_adjudication_indicator": "2",
+      "description": "MRI brain with/without contrast - 1 per date",
+      "rationale": "Anatomic consideration"
+    },
+    {
+      "hcpcs_code": "J0696",
+      "mue_value": 12,
+      "mue_adjudication_indicator": "3",
+      "description": "Ceftriaxone injection - max 12 units per date",
+      "rationale": "Clinical"
+    },
+    {
+      "hcpcs_code": "90837",
+      "mue_value": 2,
+      "mue_adjudication_indicator": "3",
+      "description": "Psychotherapy 60 min - max 2 per date",
+      "rationale": "Clinical"
+    }
+  ]
+}
